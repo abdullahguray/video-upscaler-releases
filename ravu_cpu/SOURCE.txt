@@ -1,0 +1,19 @@
+RAVU in Video Upscaler (the "Enhanced" engine)
+================================================
+
+shaders\ravu-zoom-ar-r3.hook
+    RAVU-Zoom-AR r3 upscaling shader by bjin, from mpv-prescalers:
+    https://github.com/bjin/mpv-prescalers (commit b3f0a59d68f33b7162051ea5970a5169558f0ea2).
+    It is its own source code. License: GNU Lesser General Public License v3.0 or later
+    (LICENSE.txt in this folder).
+
+ravu_cpu.dll
+    CPU port of the same shader, used by the Enhanced engine in CPU mode. It is a separate
+    library, loaded at run time by upscale-core.exe; it can be replaced by a modified build.
+    License: GNU Lesser General Public License v3.0 or later (LICENSE.txt in this folder).
+    Complete source code (ravu_cpu.cpp, ravu_cpu.h, build.cmd):
+    https://github.com/abdullahguray/video-upscaler-releases/tree/main/ravu_cpu
+    (the release tag of each app version, e.g. v0.9.4, points at the matching source).
+
+Build: Visual Studio 2022, x64:  build.cmd   (produces ravu_cpu.dll; OpenMP via vcomp140.dll)
+API:   ravu_api_version() == 1, ravu_load(hook_path), ravu_zoom_luma(...)  - see ravu_cpu.h
