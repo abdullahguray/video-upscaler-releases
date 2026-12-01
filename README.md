@@ -1,7 +1,8 @@
 # Video Upscaler for Windows: installers
 
 This repository publishes **only the installers** of Video Upscaler. The source code is
-not published here.
+not published here, except `ravu_cpu/`: the source of the LGPL-3.0 library `ravu_cpu.dll`
+that the app ships, published as its license requires.
 
 ## Download
 
