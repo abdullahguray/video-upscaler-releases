@@ -31,7 +31,6 @@ The app's own updater runs the installer only if this checksum matches.
 
 ## Third-party components
 
-The installer bundles FFmpeg (GPL v3), ncnn (BSD-3-Clause), the 4x Nomos8k SPAN OTF models
-by Helaman (CC-BY-4.0), AMD FidelityFX Super Resolution 1 (MIT) and the Microsoft Visual
-C++ runtime. Their licenses and source links are installed in the app's `licenses` folder
-(`THIRD_PARTY_NOTICES.txt`).
+The installer bundles FFmpeg (GPL v3), the RAVU shader by bjin and the `ravu_cpu.dll` library
+(LGPL-3.0, source in `ravu_cpu/`), and the Microsoft Visual C++ runtime. Their licenses and
+source links are installed in the app's `licenses` folder (`THIRD_PARTY_NOTICES.txt`).
